@@ -20,8 +20,8 @@ Do not start before Serge has reviewed round one and asked for the next round.
 ## 4. Community and Charter
 
 - [ ] 4.1 Build the Community page with the link to the discussions and the ways to take part; verify with Playwright every scenario of the `community-page` spec
-- [ ] 4.2 Build the Charter page from one Markdown file with its status and date (design D3); verify with Playwright every scenario of the `charter-page` spec, including a test that adds a paragraph to a copy of the file
-- [ ] 4.3 Remove the still-to-come page from `/community` and `/charter`; verify both routes show their real page
+- [x] 4.2 Build the Charter page from one Markdown file with its status and date (design D3); verify with Playwright every scenario of the `charter-page` spec, including a test that adds a paragraph to a copy of the file
+- [ ] 4.3 Remove the still-to-come page from `/community` and `/charter`; verify both routes show their real page (`/charter` done with 4.2; `/community` waits for its page)
 
 ## 5. Data from GitHub
 

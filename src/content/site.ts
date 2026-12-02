@@ -96,6 +96,21 @@ export const notFound = {
   text: draft("The address may be mistyped, or the page may have moved."),
 };
 
+/** The Charter page. The charter's own text is in charter.md. */
+export const charterPage = {
+  heading: draft("Charter"),
+  description: draft(
+    "The founding charter of Open-Breach: why it exists, and the statutes of the Swiss association it is to become.",
+  ),
+  /** The label above the heading while the charter is a draft; the date follows it. */
+  draftLabel: draft("Working draft · last changed"),
+  draftNote: draft(
+    "This charter is a working draft. It will change as it is refined, until Open-Breach is founded as an association.",
+  ),
+  /** The label above the heading once the charter is adopted; the date follows it. */
+  adoptedLabel: draft("Adopted"),
+};
+
 /** The page shown in place of a page that is not built yet. */
 export const stillToCome = {
   /** The heading names the page: "Community is still to come." */

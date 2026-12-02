@@ -3,6 +3,7 @@ import { projects } from "./projects.ts";
 import { releases } from "./releases.ts";
 import {
   calls,
+  charterPage,
   footer,
   frontPage,
   navigation,
@@ -51,6 +52,7 @@ export const contentSources: ContentSource[] = [
     data: stillToCome,
   },
   { page: frontPageName, file: "src/content/site.ts", name: "frontPage", data: frontPage },
+  { page: "Charter page (/charter)", file: "src/content/site.ts", name: "charterPage", data: charterPage },
   {
     page: "Every project page",
     file: "src/content/site.ts",
