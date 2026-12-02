@@ -3,7 +3,7 @@ import { projects } from "../../src/content/projects.ts";
 import { desktop, gotoReady, isInViewport, phone } from "./helpers.ts";
 
 const entries = ["Projects", "Community", "Charter", "Team"];
-const stillToCome = ["/community", "/charter", "/projects/meeseeks", "/projects/gossip", "/projects/trebuchet", "/projects/butterbot"];
+const stillToCome = ["/community", "/projects/meeseeks", "/projects/gossip", "/projects/trebuchet", "/projects/butterbot"];
 
 test.describe("shared navigation", () => {
   test.use({ viewport: desktop });

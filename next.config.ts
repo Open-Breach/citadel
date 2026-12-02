@@ -21,6 +21,8 @@ const nextConfig: NextConfig = {
   // The container image copies .next/standalone and serves it through
   // scripts/serve.mjs, which mounts it on an HTTPS server.
   output: "standalone",
+  // The Charter page reads its text from this file (src/app/charter/page.tsx).
+  outputFileTracingIncludes: { "/charter": ["./src/content/charter.md"] },
   cacheComponents: true,
   partialPrefetching: true,
   distDir: forTests ? ".next-e2e" : ".next",
